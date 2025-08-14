@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+<body>
+    <h2>Registration Form</h2>
+    <p>Please fill out the form below to register for our service:</p>
+    <form action="#" method="post" style="width: 700px; border: 1px solid #000;">
+        <table>
+            <tr>
+                <td>Name:</td>
+                <td><input type></td>
+            </tr>
+            <tr>
+                <td>Gender:</td>
+                <td>
+                    <input type="radio" name="gender" value="male"> Male
+                    <input type="radio" name="gender" value="female"> Female
+                </td>
+            </tr>
+            <tr>
+                <td>Operating System:</td>
+                <td>
+                    <select name="os">
+                        <option value="Windows">Windows</option>
+                        <option value="Linux">Linux</option>
+                        <option value="Mac">Mac</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Toys:</td>
+                <td>
+                    <input type="checkbox" name="toys[]" value="PSP Player"> PSP Player
+                    <input type="checkbox" name="toys[]" value="Wireless LAN"> Wireless LAN
+                </td>
+            </tr>
+            <tr>
+                <td>Portait:</td>
+                <td><input type="file" name="portrait"></td>
+            </tr>
+            <tr>
+                <td>Biography:</td>
+                <td><textarea rows="5" cols="30" name="biography"></textarea></td>
+            </tr>
+            <tr>
+                <td><input type="submit" value="Register"></td>
+                <td><input type="reset" value="Cancel"></td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
